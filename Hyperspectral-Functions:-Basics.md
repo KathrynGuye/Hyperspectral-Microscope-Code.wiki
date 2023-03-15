@@ -1,4 +1,4 @@
-# Basic functions for working with the h5 files output by the IMA Hyperspectral Microscope  
+Basic functions for working with the h5 files output by the IMA Hyperspectral Microscope  
 Here you can import the h5 file into a workable array, extract relevant experimental information from the h5 file, replicate simple images and plots, and extract spectral features. 
 
 ***
@@ -12,4 +12,8 @@ Here you can import the h5 file into a workable array, extract relevant experime
 
 ***
 
-**Data Import**
+    file = some_.h5_file  
+**Data Import**  
+`import_h5(file,mode = 'r')` | imports h5 file; default read-only  
+`get_library(file)` | prints the h5 tree
+
