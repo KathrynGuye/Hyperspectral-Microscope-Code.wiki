@@ -1,1 +1,15 @@
-Welcome to the Hyperspectral-Microscope-Code wiki!
+# Welcome to the Hyperspectral-Microscope-Code wiki!
+
+This code was designed and written by various members of the David Ginger Lab at the University of Washington  
+
+* Hyperspectral Microscope Code  
+    * Basics  
+        * Import h5 file  
+        * Extract relevant experimental information  
+        * Extract image data  
+        * Replicate PhySpec plots  
+    * Mapping  
+        * Extract spectral features  
+        * Map spectral features  
+
+      
