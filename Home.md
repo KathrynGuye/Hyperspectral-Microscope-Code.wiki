@@ -3,7 +3,7 @@
 This code was designed and written by various members of the David Ginger Lab at the University of Washington  
 
 * Hyperspectral Microscope Code  
-    * Basics   
+    * [Basics](https://github.com/KathrynGuye/Hyperspectral-Microscope-Code/wiki/Hyperspectral-Functions:-Basics)   
         * Import h5 file  
         * Extract relevant experimental information  
         * Extract image data  
