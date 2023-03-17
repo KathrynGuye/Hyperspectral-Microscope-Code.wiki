@@ -1,5 +1,4 @@
-
-![](https://user-images.githubusercontent.com/48839468/225806413-36d66e64-ef6a-4b3e-b771-b0e2ca2cfcdc.png)
+![image](https://user-images.githubusercontent.com/48839468/225807241-4e8255fd-cee0-460b-993b-bb2de5572b92.png)
 
 This code was designed and written by various members of the David Ginger Lab at the University of Washington  
 
