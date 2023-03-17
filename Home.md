@@ -7,7 +7,7 @@ This code was designed and written by various members of the David Ginger Lab at
         * Import h5 file  
         * Extract relevant experimental information  
         * Extract image data  
-        * Replicate PhySpec plots  
+        * Replicate commercial software plots  
     * Mapping  
         * Extract spectral features  
         * Map spectral features  
