@@ -10,6 +10,7 @@ This code was designed and written by various members of the David Ginger Lab at
         * Replicate commercial software plots  
     * Mapping  
         * Extract and map spectral features  
-        * Intensity at a given wavelength  
-        * Integrated intensity  
-      
+            * Intensity at a given wavelength  
+            * Integrated intensity  
+            * Peak Position  
+            * Linewidth  
