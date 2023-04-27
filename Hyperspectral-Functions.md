@@ -14,3 +14,6 @@ This code was designed and written by various members of the David Ginger Lab at
             * Integrated intensity  
             * Peak Position  
             * Linewidth  
+        * Mapping features in development  
+            * Intensity smoothing  
+            * Quasi-Fermi Level Splitting  
