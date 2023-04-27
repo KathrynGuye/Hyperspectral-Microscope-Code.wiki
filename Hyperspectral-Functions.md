@@ -9,7 +9,7 @@ This code was designed and written by various members of the David Ginger Lab at
         * Extract image data  
         * Replicate commercial software plots  
     * Mapping  
-        * Extract spectral features  
-        * Map spectral features  
-
+        * Extract and map spectral features  
+        * Intensity at a given wavelength  
+        * Integrated intensity  
       
