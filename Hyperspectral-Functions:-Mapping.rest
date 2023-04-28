@@ -1,0 +1,48 @@
+Under construction - come back soon!  
+  
+**HSFunctions.mapping : Extracting and mapping spectral features from the h5 files output by the IMA Hyperspectral Microscope**   
+
+Here you use the extracted data as obtained from HSFunctions.basics to extract relevant information from each pixel 
+
+_________________________  
+
+**Dependent Packages**  
+
+.. code-block:: python  
+
+	import numpy as np  
+	import matplotlib.pyplot as plt  
+	import h5py  
+	import pyUSID as usid  
+	from math import prod  
+	from scipy.signal import savgol_filter as sgf 
+
+
+_________________________  
+
+**User Input**  
+
+.. code-block:: python  
+
+        file = r'some_file.h5'  
+
+        file = hsfunctions.basics.import_h5(file)  
+
+	data_cube = hsfunctions.basics.data_cube(file)  
+	
+_________________________  
+
+**Extract and Map Spectral Features**  
+
+.. code-block:: python  
+
+	peak_map()  
+      
+        linewidth_map()  
+
+        peak_ intenisty_map()  
+
+        integrated_intensity_map()  
+
+        
+
