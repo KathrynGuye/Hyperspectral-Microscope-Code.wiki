@@ -40,7 +40,7 @@ _________________________
       
         linewidth_map()  
 
-        peak_ intenisty_map()  
+        peak_intenisty_map()  
 
         integrated_intensity_map()  
 
