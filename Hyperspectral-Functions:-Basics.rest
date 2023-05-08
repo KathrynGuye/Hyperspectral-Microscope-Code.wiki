@@ -32,32 +32,32 @@ _________________________
 
 .. code-block:: python  
 
-	import_h5(file,mode = 'r')  #imports h5 file; default read-only  
+	h5_file = import_h5(file,mode = 'r')  #imports h5 file; default read-only  
 
-	get_library(file) #prints the h5 tree  
+	get_library(h5_file) #prints the h5 tree  
 _________________________  
 
 **Extract Acquisition Information**  
 
 .. code-block:: python  
 
-	image_cube(file, transpose = True) #gets 3D array of monochromatic images  
+	image_cube(h5_file, transpose = True) #gets 3D array of monochromatic images  
 
-	wavelengths(file) #gets 1D array of wavelengths, indexes correlated with z-dimension in image cube  
+	wavelengths(h5_file) #gets 1D array of wavelengths, indexes correlated with z-dimension in image cube  
 
-	data_cube(file,transpose=True) #outputs (wavelengths,image_cube) as tuple  
+	data_cube(h5_file,transpose=True) #outputs (wavelengths,image_cube) as tuple  
 
-	get_exposure_time(file) #gets the exposure time (default in seconds)  
+	get_exposure_time(h5_file) #gets the exposure time (default in seconds)  
 
-	get_datetime(file) #image acquisition time as YYYY/MM/DD HH:MM:SS  
+	get_datetime(h5_file) #image acquisition time as YYYY/MM/DD HH:MM:SS  
 
-	bounds(file) #makes array of {min wavelength, max wavelength, stepsize}  
+	bounds(h5_file) #makes array of {min wavelength, max wavelength, stepsize}  
 
-	objective(file) #finds objective magnification (int)  
+	objective(h5_file) #finds objective magnification (int)  
 
-	processings(file) #prints list/makes array of processing steps (i.e. Subtraction, Rectification, Registration, etc)  
+	processings(h5_file) #prints list/makes array of processing steps (i.e. Subtraction, Rectification, Registration, etc)  
 
-	pixel_size(file) #makes array of pixel {size, unit}  
+	pixel_size(h5_file) #makes array of pixel {size, unit}  
 _________________________  
 
 **Extract Data Information**  
