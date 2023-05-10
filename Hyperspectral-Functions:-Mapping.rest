@@ -40,12 +40,16 @@ _________________________
 	peak_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Wavelength (nm)',**kwargs)  
       
 
-        linewidth_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Wavelength (nm)',**kwargs)  
+        #plots 2D image of the linewidth at each pixel (full-width half-max)  
+        linewidth_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Linewidth (nm)', **kwargs)  
 
-        peak_intenisty_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Peak Intensity (counts)',**kwargs)  
+        #plots 2D image of the peak intensity at each pixel (plots the maximum intensity value at each pixel; NOT the intensity at the average peak wavelength - see HSfunction.basics for plotting intensities at specific wavelength)  
+        peak_intenisty_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Peak Intensity (counts)', **kwargs)  
 
-        integrated_intensity_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Integrated Intensity (counts)',**kwargs)  
+        #plots 2D image of the sum of intensity values across full spectrum
+        integrated_intensity_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Integrated Intensity (counts)', **kwargs)  
 
-        fast_linewidth(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Wavelength (nm)',**kwargs)  
+        #plots 2D image of the linewidth (FWHM) at each pixel, but uses given data points nearest half-max; runs ~3x faster than linewidth_map but is limited by resolution of data, not recommended for publication  
+        fast_linewidth(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Wavelength (nm)', **kwargs)  
         
 
