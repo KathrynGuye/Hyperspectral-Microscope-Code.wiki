@@ -26,9 +26,9 @@ _________________________
 
         file = r'some_file.h5'  
 
-        file = hsfunctions.basics.import_h5(file)  
+        h5_file = hsfunctions.basics.import_h5(file)  
 
-	data_cube = hsfunctions.basics.data_cube(file)  
+	data_cube = hsfunctions.basics.data_cube(h5_file)  
 	
 _________________________  
 
@@ -36,13 +36,16 @@ _________________________
 
 .. code-block:: python  
 
-	peak_map()  
+	#plots 2D image of the peak position at each pixel (peak position = the wavelength associated with the maximum intensity)  
+	peak_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Wavelength (nm)',**kwargs)  
       
-        linewidth_map()  
 
-        peak_intenisty_map()  
+        linewidth_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Wavelength (nm)',**kwargs)  
 
-        integrated_intensity_map()  
+        peak_intenisty_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Peak Intensity (counts)',**kwargs)  
 
+        integrated_intensity_map(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Integrated Intensity (counts)',**kwargs)  
+
+        fast_linewidth(data_cube, fig_num=None, xlabel = 'x (pixels)', ylabel = 'y (pixels)', cmap = 'inferno', colorbar = True, label = 'Wavelength (nm)',**kwargs)  
         
 
